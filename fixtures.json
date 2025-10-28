@@ -1,0 +1,20 @@
+[
+  {
+    "doctype": "Print Format",
+    "name": "Freight Invoice",
+    "module": "Freight Management",
+    "doc_type": "Job",
+    "print_format_type": "Jinja",
+    "standard": "No",
+    "html": "{{ frappe.get_template('freight_management/templates/print_format/freight_invoice.html').render({'doc': doc}) }}"
+  },
+  {
+    "doctype": "Print Format",
+    "name": "Cost Sheet",
+    "module": "Freight Management",
+    "doc_type": "Job",
+    "print_format_type": "Jinja",
+    "standard": "No",
+    "html": "{{ frappe.get_template('freight_management/templates/print_format/cost_sheet.html').render({'doc': doc}) }}"
+  }
+]

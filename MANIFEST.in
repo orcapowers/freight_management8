@@ -1,0 +1,1 @@
+recursive-include freight_management *.json *.py *.js *.html *.md *.txt

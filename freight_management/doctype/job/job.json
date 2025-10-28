@@ -1,0 +1,462 @@
+{
+  "doctype": "DocType",
+  "name": "Job",
+  "module": "Freight Management",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Series",
+      "options": "SEA-.YYYY.-.####\nAIR-.YYYY.-.####\nLND-.YYYY.-.####\nCR-.YYYY.-.####\nJOB-.YYYY.-.####",
+      "default": "JOB-.YYYY.-.####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "date",
+      "fieldtype": "Date",
+      "label": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "trak_no",
+      "fieldtype": "Data",
+      "label": "Trak#"
+    },
+    {
+      "fieldname": "branch",
+      "fieldtype": "Data",
+      "label": "Br"
+    },
+    {
+      "fieldname": "division",
+      "fieldtype": "Data",
+      "label": "Div"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nOpen\nIn Progress\nCompleted\nCancelled",
+      "default": "Draft"
+    },
+    {
+      "fieldname": "type",
+      "fieldtype": "Select",
+      "label": "Type",
+      "options": "Import\nExport\nCross Trade"
+    },
+    {
+      "fieldname": "mode",
+      "fieldtype": "Select",
+      "label": "Mode",
+      "options": "Sea\nAir\nLand\nCourier"
+    },
+    {
+      "fieldname": "console",
+      "fieldtype": "Select",
+      "label": "Console",
+      "options": "FCL\nLCL\nBulk\nNA"
+    },
+    {
+      "fieldname": "service",
+      "fieldtype": "Data",
+      "label": "Service"
+    },
+    {
+      "fieldname": "mbl_no",
+      "fieldtype": "Data",
+      "label": "MBL#"
+    },
+    {
+      "fieldname": "hbl_no",
+      "fieldtype": "Data",
+      "label": "HBL#"
+    },
+    {
+      "fieldname": "sales_person",
+      "fieldtype": "Link",
+      "label": "Sales Ex.",
+      "options": "Sales Person"
+    },
+    {
+      "fieldname": "business_party",
+      "fieldtype": "Link",
+      "label": "Business Party",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "commodity",
+      "fieldtype": "Data",
+      "label": "Commodity"
+    },
+    {
+      "fieldname": "cargo_type",
+      "fieldtype": "Select",
+      "label": "Cargo Type",
+      "options": "General\nDG\nReefer\nODC"
+    },
+    {
+      "fieldname": "imco",
+      "fieldtype": "Data",
+      "label": "IMCO"
+    },
+    {
+      "fieldname": "load_port",
+      "fieldtype": "Link",
+      "label": "Load Port",
+      "options": "Port"
+    },
+    {
+      "fieldname": "origin",
+      "fieldtype": "Data",
+      "label": "Origin"
+    },
+    {
+      "fieldname": "origin_point",
+      "fieldtype": "Data",
+      "label": "Origin Point"
+    },
+    {
+      "fieldname": "origin_place",
+      "fieldtype": "Data",
+      "label": "Origin Place"
+    },
+    {
+      "fieldname": "destin",
+      "fieldtype": "Data",
+      "label": "Destin"
+    },
+    {
+      "fieldname": "dest_point",
+      "fieldtype": "Data",
+      "label": "Dest Point"
+    },
+    {
+      "fieldname": "dest_place",
+      "fieldtype": "Data",
+      "label": "Dest Place"
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Data",
+      "label": "Route"
+    },
+    {
+      "fieldname": "final",
+      "fieldtype": "Data",
+      "label": "Final"
+    },
+    {
+      "fieldname": "clear_point",
+      "fieldtype": "Data",
+      "label": "Clear"
+    },
+    {
+      "fieldname": "weight",
+      "fieldtype": "Float",
+      "label": "Weight (kg)"
+    },
+    {
+      "fieldname": "cbm",
+      "fieldtype": "Float",
+      "label": "CBM"
+    },
+    {
+      "fieldname": "wm_cbm",
+      "fieldtype": "Float",
+      "label": "W/M(CBM)"
+    },
+    {
+      "fieldname": "packages",
+      "fieldtype": "Int",
+      "label": "Pkgs"
+    },
+    {
+      "fieldname": "stage",
+      "fieldtype": "Data",
+      "label": "Stage"
+    },
+    {
+      "fieldname": "section_general",
+      "fieldtype": "Section Break",
+      "label": "General"
+    },
+    {
+      "fieldname": "documentation",
+      "fieldtype": "Data",
+      "label": "Documentation"
+    },
+    {
+      "fieldname": "project",
+      "fieldtype": "Link",
+      "label": "Project",
+      "options": "Project"
+    },
+    {
+      "fieldname": "completed_on",
+      "fieldtype": "Date",
+      "label": "Completed On"
+    },
+    {
+      "fieldname": "bank_release",
+      "fieldtype": "Check",
+      "label": "Bank Release"
+    },
+    {
+      "fieldname": "released_on",
+      "fieldtype": "Date",
+      "label": "Released On"
+    },
+    {
+      "fieldname": "released_as_agent_of",
+      "fieldtype": "Data",
+      "label": "As Agent of"
+    },
+    {
+      "fieldname": "can_issued_on",
+      "fieldtype": "Date",
+      "label": "CAN Issued On"
+    },
+    {
+      "fieldname": "can_expiry_on",
+      "fieldtype": "Date",
+      "label": "CAN Expiry On"
+    },
+    {
+      "fieldname": "colb1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "warehouse",
+      "fieldtype": "Link",
+      "label": "Warehouse",
+      "options": "Warehouse"
+    },
+    {
+      "fieldname": "hand_over_date",
+      "fieldtype": "Date",
+      "label": "Hand Over Date"
+    },
+    {
+      "fieldname": "offloaded_date",
+      "fieldtype": "Date",
+      "label": "Offloaded Date"
+    },
+    {
+      "fieldname": "customs_value",
+      "fieldtype": "Currency",
+      "label": "Customs Value"
+    },
+    {
+      "fieldname": "declared_value",
+      "fieldtype": "Currency",
+      "label": "Declared Value"
+    },
+    {
+      "fieldname": "insurance_value",
+      "fieldtype": "Currency",
+      "label": "Insurance Value"
+    },
+    {
+      "fieldname": "section_carrier",
+      "fieldtype": "Section Break",
+      "label": "Carrier"
+    },
+    {
+      "fieldname": "carrier_name",
+      "fieldtype": "Link",
+      "label": "Carrier",
+      "options": "Carrier"
+    },
+    {
+      "fieldname": "voyage",
+      "fieldtype": "Data",
+      "label": "Voyage"
+    },
+    {
+      "fieldname": "vessel",
+      "fieldtype": "Data",
+      "label": "Vessel"
+    },
+    {
+      "fieldname": "booking_no",
+      "fieldtype": "Data",
+      "label": "Booking#"
+    },
+    {
+      "fieldname": "load_no",
+      "fieldtype": "Data",
+      "label": "Load#"
+    },
+    {
+      "fieldname": "quot_no",
+      "fieldtype": "Data",
+      "label": "Quot#"
+    },
+    {
+      "fieldname": "section_container",
+      "fieldtype": "Section Break",
+      "label": "Container"
+    },
+    {
+      "fieldname": "containers",
+      "fieldtype": "Table",
+      "label": "Containers",
+      "options": "Job Container"
+    },
+    {
+      "fieldname": "section_item",
+      "fieldtype": "Section Break",
+      "label": "Items"
+    },
+    {
+      "fieldname": "items",
+      "fieldtype": "Table",
+      "label": "Items",
+      "options": "Job Item"
+    },
+    {
+      "fieldname": "section_party",
+      "fieldtype": "Section Break",
+      "label": "Party"
+    },
+    {
+      "fieldname": "parties",
+      "fieldtype": "Table",
+      "label": "Parties",
+      "options": "Job Party"
+    },
+    {
+      "fieldname": "section_costing",
+      "fieldtype": "Section Break",
+      "label": "Costing"
+    },
+    {
+      "fieldname": "costing_items",
+      "fieldtype": "Table",
+      "label": "Costing Items",
+      "options": "Job Costing Item"
+    },
+    {
+      "fieldname": "prov_profit",
+      "fieldtype": "Currency",
+      "label": "Prov. Profit",
+      "options": "currency"
+    },
+    {
+      "fieldname": "gross_profit",
+      "fieldtype": "Currency",
+      "label": "Gross Profit",
+      "options": "currency"
+    },
+    {
+      "fieldname": "section_notes",
+      "fieldtype": "Section Break",
+      "label": "Notes"
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Small Text",
+      "label": "Remarks"
+    }
+  ],
+  "field_order": [
+    "naming_series",
+    "date",
+    "trak_no",
+    "branch",
+    "division",
+    "status",
+    "type",
+    "mode",
+    "console",
+    "service",
+    "mbl_no",
+    "hbl_no",
+    "sales_person",
+    "business_party",
+    "commodity",
+    "cargo_type",
+    "imco",
+    "load_port",
+    "origin",
+    "origin_point",
+    "origin_place",
+    "destin",
+    "dest_point",
+    "dest_place",
+    "route",
+    "final",
+    "clear_point",
+    "weight",
+    "cbm",
+    "wm_cbm",
+    "packages",
+    "stage",
+    "section_general",
+    "documentation",
+    "project",
+    "completed_on",
+    "bank_release",
+    "released_on",
+    "released_as_agent_of",
+    "can_issued_on",
+    "can_expiry_on",
+    "colb1",
+    "warehouse",
+    "hand_over_date",
+    "offloaded_date",
+    "customs_value",
+    "declared_value",
+    "insurance_value",
+    "section_carrier",
+    "carrier_name",
+    "voyage",
+    "vessel",
+    "booking_no",
+    "load_no",
+    "quot_no",
+    "section_container",
+    "containers",
+    "section_item",
+    "items",
+    "section_party",
+    "parties",
+    "section_costing",
+    "costing_items",
+    "prov_profit",
+    "gross_profit",
+    "section_notes",
+    "remarks"
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "Accounts User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "All",
+      "read": 1
+    }
+  ],
+  "autoname": "naming_series:JOB-.YYYY.-.####",
+  "title_field": "naming_series",
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

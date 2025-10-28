@@ -1,0 +1,55 @@
+{
+  "doctype": "DocType",
+  "name": "Job Party",
+  "module": "Freight Management",
+  "custom": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "party_role",
+      "fieldtype": "Select",
+      "label": "Party Role",
+      "options": "Shipper\nConsignee\nNotify1\nNotify2\nNotify3\nAgent\nDO Party",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "party_type",
+      "fieldtype": "Select",
+      "label": "Party Type",
+      "options": "Customer\nSupplier\nCompany\nContact\nAddress",
+      "default": "Customer",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "party",
+      "fieldtype": "Dynamic Link",
+      "label": "Party",
+      "options": "party_type",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "reference_no",
+      "fieldtype": "Data",
+      "label": "Reference #"
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Small Text",
+      "label": "Remarks"
+    }
+  ],
+  "field_order": [
+    "party_role",
+    "party_type",
+    "party",
+    "reference_no",
+    "remarks"
+  ],
+  "permissions": [],
+  "autoname": "",
+  "title_field": "",
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

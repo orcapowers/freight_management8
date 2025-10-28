@@ -1,0 +1,59 @@
+{
+  "doctype": "DocType",
+  "name": "Container Type",
+  "module": "Freight Management",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "container_type",
+      "fieldtype": "Data",
+      "label": "Container Type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "teu",
+      "fieldtype": "Int",
+      "label": "TEU"
+    },
+    {
+      "fieldname": "tare_weight",
+      "fieldtype": "Float",
+      "label": "Tare Weight (kg)"
+    }
+  ],
+  "field_order": [
+    "container_type",
+    "teu",
+    "tare_weight"
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "Accounts User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "All",
+      "read": 1
+    }
+  ],
+  "autoname": "field:container_type",
+  "title_field": "container_type",
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

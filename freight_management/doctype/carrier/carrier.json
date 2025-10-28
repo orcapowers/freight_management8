@@ -1,0 +1,55 @@
+{
+  "doctype": "DocType",
+  "name": "Carrier",
+  "module": "Freight Management",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "carrier_name",
+      "fieldtype": "Data",
+      "label": "Carrier Name",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "mode",
+      "fieldtype": "Select",
+      "label": "Mode",
+      "options": "Sea\nAir\nLand\nCourier",
+      "in_list_view": 1
+    }
+  ],
+  "field_order": [
+    "carrier_name",
+    "mode"
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "Accounts User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "All",
+      "read": 1
+    }
+  ],
+  "autoname": "field:carrier_name",
+  "title_field": "carrier_name",
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}

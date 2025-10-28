@@ -1,0 +1,14 @@
+
+<h2>Cost Sheet</h2>
+<p><b>Job:</b> {{ doc.name }} | <b>Mode:</b> {{ doc.mode }} | <b>Route:</b> {{ doc.route }}</p>
+<table class="table table-bordered" width="100%">
+  <thead><tr><th>#</th><th>Description</th><th>UOM</th><th>Qty</th><th>ExRate</th><th>Cost Rate</th><th>Cost</th><th>Sales Rate</th><th>Sales</th></tr></thead>
+  <tbody>
+  {% for i,row in enumerate(doc.costing_items, start=1) %}
+    <tr>
+      <td>{{ i }}</td><td>{{ row.description }}</td><td>{{ row.uom }}</td><td>{{ row.qty }}</td><td>{{ row.exchange_rate }}</td>
+      <td>{{ row.cost_rate }}</td><td>{{ row.cost_amount }}</td><td>{{ row.sales_rate }}</td><td>{{ row.sales_amount }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
